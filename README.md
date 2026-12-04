@@ -2,7 +2,7 @@
 
 Reader tables for Survey v2.2, *LLM-Powered Agentic Trading: A Survey of Architecture Mechanisms, Pipeline Functions and Evaluation Evidence*.
 
-**Paper and appendices.** The official paper link will be available here soon.
+**Paper and appendices.** The [SSRN preprint (Abstract ID 7733638)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7733638) includes the paper and appendices. The IEEE Access journal submission is being prepared; no journal publication is claimed.
 
 | File | Contents |
 |---|---|
